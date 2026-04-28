@@ -1,0 +1,11 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+}
+
+#game-screen {
+  /* background-color: skyblue; */
+  background-image: url("./images/flappybirdbg.png");
+}
